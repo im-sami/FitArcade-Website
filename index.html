@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FitArcade — AI Camera Exergaming | Coming Soon</title>
+  <meta name="description" content="FitArcade turns your phone or laptop camera into a zero-wearable arcade game controller powered by real-time on-device pose AI. Five bodyweight games, live cloud leaderboards — coming soon on Android & Desktop." />
+  <meta name="theme-color" content="#0B0B0C" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fitarcade.app/" />
+  <meta property="og:title" content="FitArcade — Your Body Is The Controller" />
+  <meta property="og:description" content="On-device computer vision exergaming across 5 camera-controlled arcade games. In active development — dropping soon." />
+  <meta property="og:image" content="https://fitarcade.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="FitArcade — AI Exergaming | Coming Soon" />
+  <meta name="twitter:description" content="Real-time on-device pose estimation turns bodyweight workouts into arcade games. Reach us at contact@fitarcade.app." />
+  <meta name="twitter:image" content="https://fitarcade.app/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="wordmark">FIT<span>ARCADE</span></span>
+        <span class="status-pill"><span class="pulse-dot"></span>In The Works</span>
+      </a>
+      <div class="nav-links">
+        <a href="#games">5 Games</a>
+        <a href="#tech">How It Works</a>
+        <a href="#contact">Early Access</a>
+        <a href="mailto:contact@fitarcade.app" class="nav-cta">contact@fitarcade.app</a>
+      </div>
+    </div>
+  </nav>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow"><span class="pulse-dot"></span>Coming Soon &bull; Android &amp; Desktop</div>
+          <h1 class="hero-title">Your Body Is <span>The Controller.</span></h1>
+          <p class="hero-lead">
+            FitArcade turns your everyday front camera into a high-speed arcade controller powered by on-device MoveNet pose AI. No wearables, no straps, and zero video ever leaves your device.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="mailto:contact@fitarcade.app?subject=FitArcade%20Early%20Access">Request Early Access</a>
+            <a class="btn btn-secondary" href="#games">Preview 5 Games</a>
+            <button type="button" class="btn btn-ghost" data-copy-email>Copy Email</button>
+          </div>
+
+          <div class="metrics-row">
+            <div class="metric">
+              <div class="metric-val">~50MS</div>
+              <div class="metric-lbl">Camera Latency</div>
+              <div class="metric-sub">On-device MoveNet AI</div>
+            </div>
+            <div class="metric cyan">
+              <div class="metric-val">5 MODES</div>
+              <div class="metric-lbl">Arcade Workouts</div>
+              <div class="metric-sub">Calibrated per body</div>
+            </div>
+            <div class="metric violet">
+              <div class="metric-val">ZERO</div>
+              <div class="metric-lbl">Wearables Needed</div>
+              <div class="metric-sub">Front camera only</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage" aria-label="FitArcade live app preview">
+          <div class="stage-glow"></div>
+          <div class="phone hero-phone phone-left">
+            <img src="assets/game_dino.png" alt="Dino Runner jumping jacks gameplay" />
+          </div>
+          <div class="phone hero-phone phone-right">
+            <img src="assets/leaderboard.png" alt="FitArcade live cloud leaderboard" />
+          </div>
+          <div class="phone hero-phone phone-center">
+            <img src="assets/hub.png" alt="FitArcade main game hub UI" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 GAME MODES -->
+    <section class="section reveal" id="games">
+      <div class="container">
+        <div class="sec-head">
+          <div>
+            <div class="eyebrow">5 CAMERA-CONTROLLED EXERGAMES</div>
+            <h2 class="sec-title">Real Workouts. Arcade Stakes.</h2>
+          </div>
+          <p class="sec-sub">Every game pairs a distinct bodyweight exercise with strict biomechanical form checks. Tap any card to inspect the live mobile screen.</p>
+        </div>
+
+        <div class="games-grid">
+          <article class="game-card" data-accent="volt" data-img="assets/game_dino.png" data-move="Jumping Jacks" data-name="Dino Runner" data-detail="Launch over neon obstacles by hitting full overhead Jumping Jacks while your live pose skeleton tracks rep rhythm and streaks.">
+            <div class="game-shot"><img src="assets/game_dino.png" alt="Dino Runner" loading="lazy" /></div>
+            <div class="game-meta">
+              <span class="game-move">Jumping Jacks</span>
+              <h3 class="game-name">Dino Runner</h3>
+              <p class="game-desc">Time full overhead jacks to vault neon hazards.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="cyan" data-img="assets/game_lane.png" data-move="Side Lunges" data-name="Lane Switcher" data-detail="Drive laterally across three high-speed lanes using real side lunges—enforcing true knee asymmetry so fake squats never trigger shifts.">
+            <div class="game-shot"><img src="assets/game_lane.png" alt="Lane Switcher" loading="lazy" /></div>
+            <div class="game-meta">
+              <span class="game-move">Side Lunges</span>
+              <h3 class="game-name">Lane Switcher</h3>
+              <p class="game-desc">Shift lanes laterally using true asymmetric lunges.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="flame" data-img="assets/game_flappy.png" data-move="Arm Raises" data-name="Flappy Flight" data-detail="Thread tight arcade gates by raising and dropping both arms cleanly through calibrated shoulder-to-hip zones.">
+            <div class="game-shot"><img src="assets/game_flappy.png" alt="Flappy Flight" loading="lazy" /></div>
+            <div class="game-meta">
+              <span class="game-move">Arm Raises</span>
+              <h3 class="game-name">Flappy Flight</h3>
+              <p class="game-desc">Flap through elevation gates with crisp arm raises.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="violet" data-img="assets/game_squat.png" data-move="Bodyweight Squats" data-name="Squat Summit" data-detail="Drop into deep squats to charge vertical jumps and climb stacked ledges with combo multipliers and shield pickups.">
+            <div class="game-shot"><img src="assets/game_squat.png" alt="Squat Summit" loading="lazy" /></div>
+            <div class="game-meta">
+              <span class="game-move">Squats</span>
+              <h3 class="game-name">Squat Summit</h3>
+              <p class="game-desc">Power each vertical leap with calibrated full squats.</p>
+            </div>
+          </article>
+
+          <article class="game-card" data-accent="pink" data-img="assets/game_knees.png" data-move="High Knees" data-name="Knee Sprint" data-detail="Sprint down the track by alternating high knees above hip threshold with an opposite-leg-down constraint to stop hopping.">
+            <div class="game-shot"><img src="assets/game_knees.png" alt="Knee Sprint" loading="lazy" /></div>
+            <div class="game-meta">
+              <span class="game-move">High Knees</span>
+              <h3 class="game-name">Knee Sprint</h3>
+              <p class="game-desc">Alternate high knees rapidly without breaking stride.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS & TELEMETRY -->
+    <section class="section reveal" id="tech">
+      <div class="container tech-grid">
+        <div>
+          <div class="eyebrow">BUILT ON GODOT 4.7 + MOVENET + FIREBASE</div>
+          <h2 class="sec-title" style="margin-bottom: 22px;">Engineered For Real Hardware</h2>
+
+          <div class="feature-list">
+            <div class="feature-card">
+              <div class="f-num">01</div>
+              <div>
+                <h3 class="f-title">Custom ~25ms On-Device Pose Inference</h3>
+                <p class="f-body">Powered by MoveNet Lightning with 4-thread ARM Neon XNNPACK acceleration and GPU downscaling—keeping gameplay responsive even on mid-range Android phones.</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="f-num">02</div>
+              <div>
+                <h3 class="f-title">Anti-Cheat Biomechanical Rep Verification</h3>
+                <p class="f-body">Torso-normalized finite-state machines automatically scale to your height and camera distance while checking knee angles, lateral hip shifts, and hysteresis thresholds.</p>
+              </div>
+            </div>
+            <div class="feature-card">
+              <div class="f-num">03</div>
+              <div>
+                <h3 class="f-title">Daily Challenges &amp; Live Global Leaderboards</h3>
+                <p class="f-body">Sync high scores, workout summaries, shields, and rotating daily challenges cleanly via Firebase—all backed by real-time telemetry validation.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="privacy-bar">
+            PRIVACY FIRST // 100% of camera pose estimation runs locally on your phone or PC. Zero raw video frames are stored or uploaded.
+          </div>
+        </div>
+
+        <div class="dual-phones">
+          <div class="phone"><img src="assets/summary.png" alt="FitArcade post-workout summary screen" loading="lazy" /></div>
+          <div class="phone"><img src="assets/leaderboard.png" alt="FitArcade podium leaderboard screen" loading="lazy" /></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- COMING SOON & CONTACT -->
+    <section class="section reveal" id="contact">
+      <div class="container">
+        <div class="cta-box">
+          <div>
+            <div class="eyebrow">PUBLIC RELEASE IN ACTIVE DEVELOPMENT</div>
+            <h2 class="cta-title">Want Early Access Or A Live Demo?</h2>
+            <p class="cta-sub">
+              FitArcade is currently wrapping up final tuning ahead of launch on <strong>fitarcade.app</strong>. For beta invites, technical walkthroughs, or collaboration inquiries, reach out directly.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <div class="email-box">
+              <a class="btn btn-primary" href="mailto:contact@fitarcade.app?subject=FitArcade%20Inquiry">contact@fitarcade.app</a>
+              <button type="button" class="btn btn-secondary" data-copy-email>Copy Address</button>
+            </div>
+            <div class="copy-toast" id="copy-toast" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong style="color:#fff">FITARCADE</strong> &bull; AI Camera Exergaming Platform</div>
+      <div>Domain: <a href="https://fitarcade.app">fitarcade.app</a> &bull; Email: <a href="mailto:contact@fitarcade.app">contact@fitarcade.app</a></div>
+      <div>&copy; 2026 FitArcade. In Active Development.</div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for 5 Game Cards -->
+  <div class="modal" id="game-modal" aria-hidden="true" role="dialog" aria-labelledby="modal-title">
+    <div class="modal-panel">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close modal">&times;</button>
+      <div class="modal-shot"><img id="modal-img" src="" alt="" /></div>
+      <div>
+        <div class="eyebrow" id="modal-move"></div>
+        <h3 class="sec-title" id="modal-title" style="font-size: 36px; margin-bottom: 10px;"></h3>
+        <p style="font-size: 16px; color: #D4D4DC; margin-bottom: 18px;" id="modal-desc"></p>
+        <a class="btn btn-primary" href="mailto:contact@fitarcade.app?subject=FitArcade%20Game%20Preview">Ask About Early Access</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
