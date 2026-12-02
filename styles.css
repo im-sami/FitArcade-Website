@@ -105,34 +105,19 @@ body {
   color: var(--volt);
 }
 
-.status-pill {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 6px 12px;
-  border-radius: 999px;
-  border: 1px solid rgba(212, 255, 58, 0.38);
-  background: rgba(212, 255, 58, 0.08);
+.brand-divider {
+  width: 1px;
+  height: 16px;
+  background: var(--line);
+}
+
+.brand-status {
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;
-  font-weight: 700;
-  letter-spacing: 0.11em;
-  color: var(--volt);
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  color: var(--dim);
   text-transform: uppercase;
-}
-
-.pulse-dot {
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--volt);
-  box-shadow: 0 0 10px var(--volt);
-  animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-  0%, 100% { transform: scale(1); opacity: 1; }
-  50% { transform: scale(1.45); opacity: 0.45; }
 }
 
 .nav-links {
@@ -154,21 +139,6 @@ body {
   color: var(--white);
 }
 
-.nav-cta {
-  padding: 9px 16px;
-  border-radius: 999px;
-  border: 1px solid rgba(58, 224, 255, 0.38);
-  background: rgba(58, 224, 255, 0.09);
-  color: var(--cyan) !important;
-  font-family: 'JetBrains Mono', monospace;
-  font-size: 12.5px !important;
-  font-weight: 700 !important;
-}
-
-.nav-cta:hover {
-  background: rgba(58, 224, 255, 0.18);
-}
-
 /* Hero */
 .hero {
   padding: 64px 0 84px;
@@ -181,20 +151,36 @@ body {
   align-items: center;
 }
 
-.hero-eyebrow {
+.hero-kicker {
   display: inline-flex;
   align-items: center;
   gap: 10px;
-  padding: 8px 15px;
-  border: 1px solid rgba(212, 255, 58, 0.4);
-  background: rgba(212, 255, 58, 0.08);
   font-family: 'JetBrains Mono', monospace;
   font-size: 12px;
   font-weight: 700;
-  letter-spacing: 0.14em;
-  color: var(--volt);
+  letter-spacing: 0.16em;
   text-transform: uppercase;
-  margin-bottom: 22px;
+  margin-bottom: 20px;
+}
+
+.kicker-rule {
+  width: 24px;
+  height: 2px;
+  background: var(--volt);
+  flex-shrink: 0;
+}
+
+.kicker-primary {
+  color: var(--volt);
+}
+
+.kicker-sep {
+  color: #4A4A58;
+  font-weight: 500;
+}
+
+.kicker-platform {
+  color: #D6D6DC;
 }
 
 .hero-title {
@@ -283,43 +269,56 @@ body {
 
 .metrics-row {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-top: 1px solid var(--line);
+  padding-top: 22px;
+  margin-top: 4px;
 }
 
 .metric {
-  background: var(--panel);
-  border: 1px solid var(--line);
-  border-top: 3px solid var(--volt);
-  padding: 16px 16px 14px;
-  border-radius: 6px;
+  padding-right: 18px;
+  padding-left: 20px;
+  border-left: 1px solid var(--line);
 }
 
-.metric.cyan { border-top-color: var(--cyan); }
-.metric.violet { border-top-color: var(--violet); }
+.metric:first-child {
+  padding-left: 0;
+  border-left: none;
+}
+
+.metric:last-child {
+  padding-right: 0;
+}
 
 .metric-val {
   font-family: 'Anton', sans-serif;
-  font-size: 38px;
+  font-size: 40px;
   line-height: 0.95;
-  color: var(--volt);
-  margin-bottom: 6px;
+  letter-spacing: 0.01em;
+  color: var(--white);
+  margin-bottom: 8px;
 }
 
-.metric.cyan .metric-val { color: var(--cyan); }
-.metric.violet .metric-val { color: var(--violet); }
+.metric-val span {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--dim);
+  margin-left: 3px;
+  letter-spacing: 0.06em;
+}
 
 .metric-lbl {
   font-family: 'JetBrains Mono', monospace;
   font-size: 11px;
   font-weight: 700;
-  color: var(--white);
+  color: #D6D6DC;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.09em;
 }
 
 .metric-sub {
-  font-size: 12.5px;
+  font-size: 13px;
   color: var(--dim);
   margin-top: 3px;
 }
@@ -738,9 +737,12 @@ body {
   .hero-title { font-size: 46px; }
   .hero-lead { font-size: 17px; margin-bottom: 22px; }
   .btn { padding: 12px 16px; font-size: 12px; }
-  .metrics-row { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
-  .metric { padding: 11px 9px; }
-  .metric-val { font-size: 25px; }
+  .metrics-row { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-top: 16px; }
+  .metric { padding: 0 8px 0 10px; }
+  .metric:first-child { padding-left: 0; }
+  .metric:last-child { padding-right: 0; }
+  .metric-val { font-size: 28px; margin-bottom: 5px; }
+  .metric-val span { font-size: 11px; }
   .metric-lbl { font-size: 9.5px; }
   .metric-sub { font-size: 11px; }
   .hero-stage { height: 390px; margin-top: 4px; overflow: hidden; }
@@ -759,6 +761,5 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .pulse-dot { animation: none; }
   .reveal { opacity: 1; transform: none; transition: none; }
 }
