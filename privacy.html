@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — FitArcade</title>
+  <meta name="description" content="FitArcade Privacy Policy and account deletion instructions. On-device camera pose tracking (no video stored or uploaded), Firebase account & leaderboard sync, and full user deletion rights." />
+  <meta name="theme-color" content="#0B0B0C" />
+  <link rel="canonical" href="https://fitarcade.app/privacy" />
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://fitarcade.app/privacy" />
+  <meta property="og:title" content="Privacy Policy — FitArcade" />
+  <meta property="og:description" content="100% on-device camera pose estimation with zero video storage or upload. Read how FitArcade handles accounts, leaderboards, and data deletion." />
+  <meta property="og:image" content="https://fitarcade.app/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Privacy Policy — FitArcade" />
+  <meta name="twitter:description" content="On-device pose AI with zero video recording or upload. Full details on data, security, and account deletion." />
+  <meta name="twitter:image" content="https://fitarcade.app/og-image.png" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="container nav-inner">
+      <a href="/" class="brand">
+        <span class="wordmark">FIT<span>ARCADE</span></span>
+        <span class="brand-divider" aria-hidden="true"></span>
+        <span class="brand-status">Privacy</span>
+      </a>
+      <div class="nav-links">
+        <a href="/#games">5 Games</a>
+        <a href="/#tech">How It Works</a>
+        <a href="/#contact">Early Access</a>
+        <a href="/privacy" class="active">Privacy</a>
+      </div>
+    </div>
+  </nav>
+
+  <main class="legal-page">
+    <div class="container legal-wrap">
+      <header class="legal-header">
+        <div class="hero-kicker">
+          <span class="kicker-rule" aria-hidden="true"></span>
+          <span class="kicker-primary">Legal</span>
+          <span class="kicker-sep" aria-hidden="true">/</span>
+          <span class="kicker-platform">app.fitarcade.game</span>
+        </div>
+        <h1 class="hero-title legal-title">Privacy <span>Policy</span></h1>
+        <p class="legal-meta">Effective Date: December 3, 2026 &bull; Last Updated: December 3, 2026</p>
+        <p class="legal-intro">
+          FitArcade is built around a simple rule: your workout video stays on your phone. This policy explains what data FitArcade (package <code>app.fitarcade.game</code>) and <a href="https://fitarcade.app/" class="legal-link">fitarcade.app</a> process, how cloud accounts and leaderboards work, and how you can delete your account at any time.
+        </p>
+      </header>
+
+      <div class="legal-summary">
+        <div class="legal-card">
+          <div class="legal-card-label">01 // Camera AI</div>
+          <div class="legal-card-title">On-Device Only</div>
+          <p class="legal-card-body">Camera frames are processed ephemerally in device memory and are never recorded, saved, or uploaded.</p>
+        </div>
+        <div class="legal-card">
+          <div class="legal-card-label">02 // Monetization</div>
+          <div class="legal-card-title">No Ads Or Brokers</div>
+          <p class="legal-card-body">FitArcade contains no third-party advertising SDKs and never sells or rents your personal information.</p>
+        </div>
+        <div class="legal-card">
+          <div class="legal-card-label">03 // Control</div>
+          <div class="legal-card-title">Instant Deletion</div>
+          <p class="legal-card-body">Delete your account and cloud profile anytime inside Settings or via <a href="#account-deletion" class="legal-link">email request</a>.</p>
+        </div>
+      </div>
+
+      <article class="legal-body">
+        <section class="legal-section">
+          <h2>1. Overview &amp; Scope</h2>
+          <p>
+            This Privacy Policy applies to the <strong>FitArcade</strong> mobile application (Android package ID <code>app.fitarcade.game</code>) and our website at <a href="https://fitarcade.app/" class="legal-link">https://fitarcade.app</a>. By using FitArcade, you agree to the practices described below.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>2. Camera &amp; On-Device Pose Estimation</h2>
+          <p>
+            FitArcade requests Android camera permission (<code>android.permission.CAMERA</code>) strictly to power real-time exercise controls across its five arcade modes (Jumping Jacks, Side Lunges, Arm Raises, Bodyweight Squats, and High Knees).
+          </p>
+          <ul class="legal-list">
+            <li><strong>100% Local Processing:</strong> Pose landmark estimation runs entirely on your device using Google MoveNet Lightning / TensorFlow Lite.</li>
+            <li><strong>Zero Recording or Upload:</strong> Camera frames are inspected transiently in volatile memory to detect body keypoints (such as shoulder, hip, knee, and wrist coordinates) and are immediately discarded. FitArcade never writes video or photos to storage and never transmits camera images to any server.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>3. Information We Collect</h2>
+          <p>To support optional cloud sync, global leaderboards, and social challenges, FitArcade collects and stores the following data:</p>
+          <ul class="legal-list">
+            <li><strong>Account &amp; Profile Identifiers:</strong> When you first play as a guest, Firebase Authentication assigns an anonymous user ID alongside the display name you choose (plus an auto-generated friend tag). If you optionally link <strong>Google Sign-In</strong>, we receive your Google account ID, email address, and display name so you can sign in across devices.</li>
+            <li><strong>Gameplay &amp; Exercise Activity:</strong> Game scores, repetition counts, workout duration, streaks, weekly totals, calibrated exercise mode, and basic gameplay/anti-cheat telemetry submitted when finishing a session.</li>
+            <li><strong>Social Features:</strong> Friend connections, incoming/outgoing friend requests, 1v1 seeded duels, and club memberships or seeded club challenges you choose to join.</li>
+            <li><strong>Local App Preferences:</strong> Sound, haptics, camera mirror, skeleton overlay visibility, calibration settings, and cached session history stored locally on your device.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>4. How We Use Your Information</h2>
+          <ul class="legal-list">
+            <li>Run camera-based rep detection and render real-time gameplay on your device.</li>
+            <li>Save your best scores, workout history, and profile when you play offline or online.</li>
+            <li>Power global and friend leaderboards, 1v1 duels, clubs, and weekly activity summaries.</li>
+            <li>Verify session integrity, enforce Firestore security rules, and prevent leaderboard manipulation.</li>
+            <li>Respond to support or account deletion inquiries sent to <a href="mailto:contact@fitarcade.app" class="legal-link">contact@fitarcade.app</a>.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>5. Third-Party Service Providers</h2>
+          <p>FitArcade uses trusted Google infrastructure strictly to operate authentication and cloud storage—never for third-party advertising:</p>
+          <ul class="legal-list">
+            <li><strong>Google Firebase Authentication &amp; Cloud Firestore:</strong> Manages anonymous guest sessions, optional Google Sign-In linking, user profiles, scores, clubs, and friends data over encrypted HTTPS/TLS connections.</li>
+            <li><strong>Google Play Services / Google Sign-In:</strong> Used only when you tap to sign in with Google on Android.</li>
+          </ul>
+          <p>
+            Google’s processing of data as an infrastructure provider is governed by the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer" class="legal-link">Google Privacy Policy</a>.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>6. Data Sharing &amp; Public Visibility</h2>
+          <ul class="legal-list">
+            <li><strong>What Other Players Can See:</strong> Signed-in players using FitArcade can see your chosen display name, friend tag, club affiliation, and game/leaderboard scores within social, club, and leaderboard screens.</li>
+            <li><strong>What Stays Private:</strong> Your email address, authentication tokens, and internal account credentials are never displayed publicly to other players.</li>
+            <li><strong>No Sale of Data:</strong> We never sell, rent, or trade user data to advertisers, data brokers, or unrelated third parties.</li>
+          </ul>
+        </section>
+
+        <section class="legal-section">
+          <h2>7. Data Security &amp; Retention</h2>
+          <p>
+            All communication between the FitArcade app and Firebase servers is encrypted in transit using TLS/HTTPS, and access to Firestore collections is restricted by server-side security rules. We retain your cloud profile and gameplay data only for as long as your account remains active or until you delete it. Local session data on your device is removed when you clear app storage or uninstall FitArcade.
+          </p>
+        </section>
+
+        <section class="legal-section" id="account-deletion">
+          <h2>8. Account &amp; Data Deletion</h2>
+          <p>You can permanently delete your FitArcade account and associated cloud data at any time using either method below:</p>
+
+          <div class="legal-callout">
+            <h3>Option A — Delete Directly In the App (Immediate)</h3>
+            <p>
+              Open <strong>FitArcade &rarr; Settings &rarr; Account &rarr; Delete Account</strong> and confirm. This permanently deletes your Firebase Authentication account, profile, friend/club records, saved scores, and local session files. <em>(If your Google Sign-In session is old, you may be prompted to sign in again briefly before deletion completes.)</em>
+            </p>
+          </div>
+
+          <div class="legal-callout">
+            <h3>Option B — Request Deletion By Email (Without Installing the App)</h3>
+            <p>
+              Send an email to <a href="mailto:contact@fitarcade.app?subject=FitArcade%20Account%20Deletion%20Request" class="legal-link">contact@fitarcade.app</a> with the subject <strong>FitArcade Account Deletion Request</strong> from the Google email linked to your account (or include your display name and friend tag for guest accounts). We will permanently erase your authentication record, profile, scores, and social data within <strong>7 business days</strong> and confirm once completed.
+            </p>
+          </div>
+        </section>
+
+        <section class="legal-section">
+          <h2>9. Children’s Privacy</h2>
+          <p>
+            FitArcade is not directed to children under the age of 13 (or the equivalent minimum age in your jurisdiction), and we do not knowingly collect personal information from children under 13. If you believe a child has provided personal information to FitArcade, please contact <a href="mailto:contact@fitarcade.app" class="legal-link">contact@fitarcade.app</a> so we can promptly delete it.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>10. Your Privacy Rights &amp; Updates</h2>
+          <p>
+            Depending on your location, you may have the right to access, correct, or delete personal information held about you. You can update your display name in Settings, delete your account in-app at any time, or contact us by email. We may update this Privacy Policy as FitArcade evolves; any updates will be posted on this page with an updated “Last Updated” date.
+          </p>
+        </section>
+
+        <section class="legal-section">
+          <h2>11. Contact Us</h2>
+          <p>
+            Questions about privacy, security, or data requests? Reach the FitArcade team directly at <a href="mailto:contact@fitarcade.app" class="legal-link">contact@fitarcade.app</a>.
+          </p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong style="color:#fff">FITARCADE</strong> &bull; AI Camera Exergaming Platform</div>
+      <div class="footer-links">
+        <a href="mailto:contact@fitarcade.app">contact@fitarcade.app</a>
+        <span aria-hidden="true">&bull;</span>
+        <a href="/privacy">Privacy Policy</a>
+      </div>
+      <div>&copy; 2026 FitArcade. In Active Development.</div>
+    </div>
+  </footer>
+</body>
+</html>

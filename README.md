@@ -4,6 +4,7 @@ Single-page dark neon-arcade teaser site for **FitArcade** (on-device camera pos
 
 ## Structure
 - `index.html` — Single-page landing teaser (`Hero`, `5 Exergames`, `How It Works`, `Coming Soon & Contact`)
+- `privacy.html` — Google Play–compliant Privacy Policy & Account Deletion page (`/privacy`)
 - `styles.css` — Responsive obsidian + Volt Lime design system matching FitArcade's UI
 - `script.js` — Copy `contact@fitarcade.app` button feedback, interactive game spotlight modal, and reveal animations
 - `assets/` — Live in-app captures (`hub.png`, `game_dino.png`, `game_lane.png`, `game_flappy.png`, `game_squat.png`, `game_knees.png`, `leaderboard.png`, `summary.png`)
