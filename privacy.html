@@ -97,10 +97,11 @@
 
         <section class="legal-section">
           <h2>3. Information We Collect</h2>
-          <p>To support optional cloud sync, global leaderboards, and social challenges, FitArcade collects and stores the following data:</p>
+          <p>To support optional cloud sync, global leaderboards, social challenges, and hardware performance optimization, FitArcade collects and stores the following data:</p>
           <ul class="legal-list">
             <li><strong>Account &amp; Profile Identifiers:</strong> When you first play as a guest, Firebase Authentication assigns an anonymous user ID alongside the display name you choose (plus an auto-generated friend tag). If you optionally link <strong>Google Sign-In</strong>, we receive your Google account ID, email address, and display name so you can sign in across devices.</li>
-            <li><strong>Gameplay &amp; Exercise Activity:</strong> Game scores, repetition counts, workout duration, streaks, weekly totals, calibrated exercise mode, and basic gameplay/anti-cheat telemetry submitted when finishing a session.</li>
+            <li><strong>Gameplay &amp; Exercise Activity:</strong> Game mode, scores, repetition counts, workout duration, completion status, streaks, weekly totals, and calibrated exercise progress submitted when finishing a session.</li>
+            <li><strong>Device &amp; Performance Diagnostics:</strong> Device model name (such as your phone model), operating system/platform, app version, hardware acceleration mode (CPU or GPU), and aggregate on-device pose-tracking metrics (session median latency, p95 latency, preprocessing/inference/post-processing timings, effective tracking FPS, and frame-drop percentage) logged on session completion and heartbeat updates to monitor performance across hardware.</li>
             <li><strong>Social Features:</strong> Friend connections, incoming/outgoing friend requests, 1v1 seeded duels, and club memberships or seeded club challenges you choose to join.</li>
             <li><strong>Local App Preferences:</strong> Sound, haptics, camera mirror, skeleton overlay visibility, calibration settings, and cached session history stored locally on your device.</li>
           </ul>
@@ -112,6 +113,7 @@
             <li>Run camera-based rep detection and render real-time gameplay on your device.</li>
             <li>Save your best scores, workout history, and profile when you play offline or online.</li>
             <li>Power global and friend leaderboards, 1v1 duels, clubs, and weekly activity summaries.</li>
+            <li>Monitor pose-tracking latency, frame rate, and CPU/GPU compatibility across Android device models to improve performance and stability.</li>
             <li>Verify session integrity, enforce Firestore security rules, and prevent leaderboard manipulation.</li>
             <li>Respond to support or account deletion inquiries sent to <a href="mailto:contact@fitarcade.app" class="legal-link">contact@fitarcade.app</a>.</li>
           </ul>
@@ -133,7 +135,7 @@
           <h2>6. Data Sharing &amp; Public Visibility</h2>
           <ul class="legal-list">
             <li><strong>What Other Players Can See:</strong> Signed-in players using FitArcade can see your chosen display name, friend tag, club affiliation, and game/leaderboard scores within social, club, and leaderboard screens.</li>
-            <li><strong>What Stays Private:</strong> Your email address, authentication tokens, and internal account credentials are never displayed publicly to other players.</li>
+            <li><strong>What Stays Private:</strong> Your email address, authentication tokens, internal account credentials, and device/performance diagnostic logs are never shown publicly to other players (diagnostic metrics are visible only in your account records and to FitArcade administrators on our internal performance dashboard).</li>
             <li><strong>No Sale of Data:</strong> We never sell, rent, or trade user data to advertisers, data brokers, or unrelated third parties.</li>
           </ul>
         </section>
