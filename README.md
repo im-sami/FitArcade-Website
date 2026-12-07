@@ -52,24 +52,6 @@ FitArcade turns your phone's front camera into a form-aware arcade controller po
 
 ---
 
-## Local Preview
-
-Zero build tools or dependencies required:
-
-```bash
-git clone https://github.com/im-sami/FitArcade-Website.git
-cd FitArcade-Website
-
-# Python 3:
-python -m http.server 8080
-# or Node.js:
-npx serve .
-```
-
-Open [http://localhost:8080](http://localhost:8080) in your browser.
-
----
-
 ## Closed Beta Access
 
 FitArcade is currently in closed beta testing on Android (Google Play). To request a tester invite or get in touch regarding privacy or collaboration, email [**contact@fitarcade.app**](mailto:contact@fitarcade.app).
