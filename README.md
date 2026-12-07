@@ -70,14 +70,6 @@ Open [http://localhost:8080](http://localhost:8080) in your browser.
 
 ---
 
-## Deployment (`fitarcade.app` on Vercel)
-
-1. Import `im-sami/FitArcade-Website` in the Vercel dashboard with **Framework Preset = `Other`** and **Root Directory = `./`**, or run `vercel --prod` from the repository root.
-2. Under **Project Settings → Domains**, attach `fitarcade.app` and `www.fitarcade.app`.
-3. Configure your DNS `A` / `CNAME` records as prompted by Vercel for automatic SSL.
-
----
-
 ## Closed Beta Access
 
 FitArcade is currently in closed beta testing on Android (Google Play). To request a tester invite or get in touch regarding privacy or collaboration, email [**contact@fitarcade.app**](mailto:contact@fitarcade.app).
